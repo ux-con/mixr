@@ -33,12 +33,23 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; }
 nav a { font-weight: 600; text-decoration: none; }
 nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
 
-/* The poster: the app icon where the house mark would sit, a large gap, then the name. */
+/* The poster: the family's closed square, a large gap, then the name. */
 .poster { padding: 0 var(--margin) clamp(3rem, 7vw, 6rem); }
-.app-icon {
-  display: block; width: clamp(5rem, 16vw, 14rem); aspect-ratio: 1;
+/* The square is the app's frame (Connor: "instead of the rounded app container"): it holds
+   MiXR's icon artwork edge to edge, with no rounded tile and no padding. */
+.mark {
+  display: grid; place-items: center;
+  width: clamp(5rem, 16vw, 14rem); aspect-ratio: 1; border: clamp(.65rem, 1.7vw, 1.5rem) solid;
   margin: clamp(2rem, 5vw, 4rem) 0 clamp(3rem, 10vw, 10rem) auto;
 }
+.mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* More from Meaningless Software: each app's frame in a small square, the name beneath, one link. */
+.family { display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; list-style: none; padding: 0; margin: 0; }
+.family a { display: inline-flex; flex-direction: column; gap: .6rem; text-decoration: none; font-weight: 800; letter-spacing: -.02em; }
+.family a:hover .label { text-decoration: underline; text-decoration-thickness: 2px; }
+.sq { display: block; width: clamp(4.5rem, 8vw, 6rem); aspect-ratio: 1; border: clamp(.3rem, .6vw, .45rem) solid; }
+.sq img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .poster .statement { margin-top: clamp(1.25rem, 3vw, 2.25rem); }
 
 h1, h2 { margin: 0; font-family: var(--display); font-weight: 400; letter-spacing: -.075em; }
