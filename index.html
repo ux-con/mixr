@@ -5,41 +5,70 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MiXR: Remote for XR Mixers</title>
 <meta name="description" content="MiXR is a remote for the XR18, X18, XR16 and XR12 digital mixers, on iPad, iPhone and Mac.">
-<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://mixr.meaningless.app/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="img/icon-64.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 </head>
-<body>
-<main>
-<header>
-  <div class="mark"><img src="img/wordmark-dark.png" alt="MiXR" width="192" height="150"></div>
-  <div class="maker">MEANINGLESS SOFTWARE</div>
-  <div class="sub">Remote for XR mixers, on iPad, iPhone and Mac</div>
-  <nav><a href="support/">Support</a><a href="privacy/">Privacy</a></nav>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="https://meaningless.app/">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="" aria-current="page">MiXR</a>
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy</a>
+  </nav>
 </header>
+<main id="content">
+<section class="poster" aria-labelledby="name">
+  <img class="app-icon" src="img/icon-256.png" srcset="img/icon-256.png 1x, img/icon-512.png 2x" width="224" height="224" alt="">
+  <h1 id="name">MiXR</h1>
+  <p class="statement">Your mixer still works. Now the app does too.</p>
+  <p class="lede">A remote for the XR18, X18, XR16 and XR12 digital mixers, on iPad, iPhone and Mac.</p>
+</section>
 
-<p>MiXR is a remote for the XR18, X18, XR16 and XR12 digital mixers, built for the people who run them at rehearsals and shows.</p>
+<section class="band ink" aria-label="MiXR on iPad">
+  <figure class="shot">
+    <picture>
+      <source type="image/webp" srcset="img/ipad-eq-1032.webp 1032w, img/ipad-eq-2064.webp 2064w" sizes="(min-width: 48rem) 44rem, 100vw">
+      <img src="img/ipad-eq-1032.jpg" width="1032" height="1376" alt="MiXR on iPad: a snare channel's EQ curve over a live, colored spectrum, with every channel strip, Mute All and the monitor mixes along the bottom.">
+    </picture>
+    <figcaption>The EQ page on iPad, with the sound of the channel drawn behind the curve. Shown on the built-in XR18 demo mixer.</figcaption>
+  </figure>
+</section>
 
-<div class="card">
-  <p><strong>Try everything free.</strong> Open a demo mixer of your model from the first screen: no hardware, no network, no account. When you are ready to run your own mixer, unlock it once. There is no subscription.</p>
-</div>
+<section class="band accent split" aria-labelledby="free">
+  <h2 id="free">Try everything free.</h2>
+  <div>
+    <p class="lede">Open a demo mixer of your model from the first screen: no hardware, no network, no account.</p>
+    <p>To run your own mixer, unlock it once. One purchase covers MiXR on iPhone, iPad and Mac. There is no subscription.</p>
+    <p class="status">Coming to the App Store</p>
+  </div>
+</section>
 
-<ul>
-  <li>Every fader, mute, solo, pan and meter, with EQ, gate, compressor, sends, effects, routing and snapshots</li>
-  <li>Mute All, always within reach, and the mix comes back exactly as it was</li>
-  <li>Presets that fit the strip, and your own saved channel, monitor, room and effect presets</li>
-  <li>My Mix: a device that controls only one player's monitor mix</li>
-  <li>Mix Backups: the whole mix in a file on your device</li>
-</ul>
-
-<p class="dim">Works on the mixer's own Wi-Fi, with no internet. Collects no data.</p>
-
-<footer>
-  © 2026 Meaningless Industries, LLC. MiXR is made by Meaningless Software, a division of Meaningless Industries, LLC.<br>
-  MiXR is an independent app. It is not affiliated with, endorsed by or sponsored by Behringer or Music Tribe. XR18, X18, XR16 and XR12 are model names of their respective owner, used here only to say which mixers the app works with.
-</footer>
+<section class="band" aria-labelledby="what">
+  <h2 class="section-title" id="what">What it does</h2>
+  <ul class="findings">
+    <li>Every fader, mute, solo, pan and meter</li>
+    <li>EQ with a live spectrum, gate, compressor, sends and effects</li>
+    <li>Mute All, always in reach, and the mix comes back exactly as it was</li>
+    <li>My Mix: a device that controls only one player's monitor mix</li>
+    <li>Presets, snapshots and Mix Backups</li>
+    <li>Device Mic: your device's own microphone as a live spectrum</li>
+  </ul>
+  <p>Works on the mixer's own Wi-Fi, with no internet. Collects no data.</p>
+  <p><a class="go" href="support/">Get help with MiXR</a></p>
+</section>
 </main>
+<footer class="site">
+  <p>© 2026 Meaningless Industries, LLC. MiXR is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p>MiXR is an independent app. It is not affiliated with, endorsed by or sponsored by Behringer or Music Tribe. XR18, X18, XR16 and XR12 are model names of their respective owner, used here only to say which mixers the app works with.</p>
+  <p class="links"><a href="support/">Support</a> <a href="privacy/">Privacy</a> <a href="#top">Back to top</a></p>
+</footer>
 </body>
 </html>
