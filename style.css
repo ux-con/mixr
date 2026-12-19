@@ -1,4 +1,4 @@
-/* mixr.meaningless.software on "Simply Bold", the Meaningless Industries system (Connor, 2026-12-06).
+/* mixr.meaningless.software on "Simply Bold", the Meaningless Industries system (2026-12-06).
    Tokens and patterns follow meaningless.industries/style.css: warm paper and near-black ink,
    reversed for a deliberate change of section; Archivo Black for large statements, Archivo for
    everything else; one common left margin; one dominant element per section. MiXR adds one
@@ -23,7 +23,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip { position: absolute; left: -999px; top: .75rem; background: var(--ink); color: var(--paper); padding: .5rem .75rem; z-index: 30; }
 .skip:focus { left: var(--margin); }
 
-/* Header: compact uppercase wordmark opposite plain navigation, one rule beneath. Sticky (Connor,
+/* Header: compact uppercase wordmark opposite plain navigation, one rule beneath. Sticky (
    2026-12-06, every site): it stays at the top, paper over every band, and its 1px rule sits on
    the margin rather than across the full width. */
 html { scroll-padding-top: 6rem; }
@@ -42,7 +42,7 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
 
 /* The poster: the family's closed square, a large gap, then the name. */
 .poster { padding: 0 var(--margin) clamp(3rem, 7vw, 6rem); }
-/* The square holds MiXR's own artwork on a transparent canvas, no tile (Connor, 2026-12-06: "the
+/* The square holds MiXR's own artwork on a transparent canvas, no tile (2026-12-06: "the
    same padding as the Mesh logo"): the image is 512 with the artwork's longer side at 400, centred. */
 .mark {
   display: grid; place-items: center;
@@ -110,7 +110,7 @@ footer.site .links a { margin-right: 1.25rem; font-weight: 600; }
 .band.ink + footer.site, .band.accent + footer.site { border-top: 0; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
 
-/* No orphans (Connor, 2026-12-06): a word never sits alone on the last line of a paragraph, list
+/* No orphans (2026-12-06): a word never sits alone on the last line of a paragraph, list
    item, caption, cell or heading. text-wrap: pretty for running text, balance for headings;
    no-orphans.js binds the last two words in every browser; pretty alone still leaves some. */
 p, li, dd, dt, figcaption, blockquote, td, th, label, .lede, .statement, .note, .tagline, .motto { text-wrap: pretty; }
